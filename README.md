@@ -1,7 +1,7 @@
 # @multiplist/mcp-server
 
 > **Portable AI Memory Vault & Workspace**  
-> Connect Claude Desktop, Claude Code, Cursor, Antigravity IDE, and frontier LLMs directly to your private Multiplist brain.
+> The Shared Office for Human and AI — continuous, line-cited memory across Claude, ChatGPT, Cursor, LM Studio, and terminal agents.
 
 [![npm version](https://img.shields.io/npm/v/@multiplist/mcp-server.svg)](https://www.npmjs.com/package/@multiplist/mcp-server)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
@@ -9,15 +9,25 @@
 
 ---
 
+## 💻 Two Ways to Run Multiplist
+
+| Surface | Best For | Privacy & Cost |
+| :--- | :--- | :--- |
+| **[Multiplist Desktop for macOS](https://multiplist.ai/download)** *(Local `stdio` MCP)* | Claude Desktop, Claude Code, ChatGPT Desktop &amp; Codex, Cursor, Antigravity, and **LM Studio** | **Free forever locally** · Zero Cloud Custody — mounts existing Mac folders in place, searches **125,000+ line-cited excerpts in &lt;15ms at $0 compute**, native PDF + Apple Vision OCR, automatic `.env`/`.ssh` shielding. |
+| **Hosted Cloud MCP** *(`https://multiplist.ai/mcp` via this package or Streamable HTTP)* | **Claude.ai web/mobile, ChatGPT web, Gemini web, Perplexity, and Grok** away from your Mac | **Private Sovereign Vault** — zero third-party telemetry, zero model training on your data, exact line-cited provenance. |
+
+> **Want the free local Mac app?** Download the Apple Silicon `.dmg` with zero signup wall at **[multiplist.ai/download](https://multiplist.ai/download)**.
+
+---
+
 ## 🌟 What is Multiplist?
 
-Your AI conversations are high-density intellectual property. Most memory tools save flat markdown text or generic summaries. Multiplist treats your thinking as structured capital:
+Most MCP servers either dump whole files into your context window (burning tokens and degrading answers) or lock your notes inside a proprietary cloud database. Multiplist indexes your real documents and AI transcripts into **deterministic, line-cited Excerpts** first ($0 compute), with optional 8-category Seed extraction when you want deeper semantic synthesis:
 
-1. **8 Canonical Categories of Meaning:** Automatically mines conversations for decisions, frameworks, golden passages, definitions, actions, questions, offers, and emergence.
-2. **Exact Provenance:** Every claim, decision, and model traces back to exact line and character boundaries in your source conversations (`[Seed <uuid>]`).
-3. **Continuous Workspaces:** Tactile Bento containers, studio desks, 5-lane progression boards (`📥 Intake` ➔ `⚡ Doing` ➔ `⏸️ Needs Context` ➔ `👁️ Review` ➔ `🚢 Shipped`), and card graduation.
-4. **The Shared Office for Human and AI:** Continuous workspace coordination (Bento studios, decks, and cards) that connects chat decisions to real-world project tracking.
-5. **Zero Data Custody:** Transcripts and extractions write directly into your private Multiplist vault.
+1. **Anti-Context-Rot Retrieval:** Return bounded, line-cited Excerpts (`Lines X–Y`) instead of raw whole-file dumps—annotated with `readOnlyHint: true` for smooth tool loops across frontier and local models.
+2. **Zero Migration on Mac:** Mount existing folders—including an active Obsidian vault, `~/Downloads` PDFs/DOCX, HTML capsules, and AI chat exports—without copying or altering originals.
+3. **Calm Shared Studios &amp; Portable HTML Capsules:** Pin sources into focused Studios with Kanban citations, a visual Writer, and self-contained offline `.html` Capsule exports.
+4. **8 Canonical Categories (Optional Cloud/BYOK Extraction):** Decisions, frameworks, golden passages, definitions, actions, questions, offers, and emergence with exact character boundaries.
 
 ---
 
@@ -131,7 +141,7 @@ Multiplist exports 18 interactive prompt templates with typed arguments for 1-cl
 | | `/desk-orientation` | `studio` (req) | Inspect desk state, resident agent, tool bouquet & active cards |
 | | `/scaffold-runway` | `studio` (req) | Scaffold canonical 5-lane agent runway for a studio |
 | **Marginalia** | `/add-marginalia` | `source`, `note` (req) | Attach commentary, corrections, or tension flags with scribe provenance |
-| **Local Silicon** | `/query-local-model` | `prompt` (req), `model?` | Execute inference on a local language model via the configured local inference runtime |
+| **Local Models** | `/query-local-model` | `prompt` (req), `model?` | Execute inference on a local language model via the configured local inference runtime |
 
 ---
 
