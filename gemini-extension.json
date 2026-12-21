@@ -1,0 +1,17 @@
+{
+  "name": "multiplist",
+  "version": "1.1.1",
+  "description": "Portable AI Memory Vault & Workspace — search your local Mac folders or Multiplist Cloud Vault with line-cited excerpts over MCP.",
+  "mcpServers": {
+    "multiplist": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@multiplist/mcp-server@latest"
+      ],
+      "env": {
+        "MULTIPLIST_MCP_TOKEN": "${MULTIPLIST_MCP_TOKEN}"
+      }
+    }
+  }
+}
