@@ -6,8 +6,8 @@ Use this guide when a user asks you to connect **Multiplist** (their Portable AI
 
 Best for macOS Apple Silicon users working in **Claude Desktop, Claude Code, Cursor, ChatGPT Desktop / Codex, Antigravity, or LM Studio**.
 
-1. Have the user download **Multiplist Desktop v3** from `https://multiplist.ai/download` (or GitHub Releases: `https://github.com/multiplist/mcp-server/releases`).
-2. Drag `Multiplist Desktop v3.app` to `/Applications` and open it (first launch on unsigned beta: right-click → Open, or `xattr -cr "/Applications/Multiplist Desktop v3.app"`).
+1. Have the user download **Multiplist Desktop for Mac** from `https://multiplist.ai/download` (or GitHub Releases: `https://github.com/multiplist/mcp-server/releases`).
+2. Drag `Multiplist.app` to `/Applications` and open it (first launch on unsigned beta: right-click → Open, or `xattr -cr "/Applications/Multiplist.app"`).
 3. Inside the app, open **Folders & AI** in the left sidebar and click **Connect** next to the user's AI client. Multiplist writes the local `stdio` MCP entry automatically with zero manual JSON editing.
 
 ## Option 2: Hosted Cloud Bridge (`https://multiplist.ai/mcp` — Web, Mobile & Multi-Device)

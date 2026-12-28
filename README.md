@@ -73,16 +73,15 @@ For remote agents or clients supporting StreamableHTTP:
 
 ---
 
-## 🛠️ 71 Canonical Tools Across 4 Tiers
+## 🛠️ Tool Bouquet & Plans
 
-Multiplist features progressive tool disclosure matching your provisioned workspace tier:
+Multiplist exposes a lean **20-tool Excerpt-first default bouquet** (12 read-only + 8 write tools) on `https://multiplist.ai/mcp` to keep context windows fast and focused (append `?profile=full` for the full legacy & extraction catalog):
 
-| Tier | Price | Tools | Capabilities |
-| :--- | :--- | :--- | :--- |
-| **Core** | Free | **12** | Single-source capture, verbatim extraction, epistemic search, and discovery |
-| **Plus** | $19/mo | **48** | Bento workspaces, studios, decks, lanes, cards, folders, custom skills, marginalia |
-| **Pro** | $49/mo | **6** | Autonomous agent runways, desk state, autonomy audit logs, production deliverables |
-| **Realm** | $149/mo | **5** | Sovereign realm mesh, cross-realm sharing, domain isolation |
+| Surface / Plan | Price | Capabilities |
+| :--- | :--- | :--- |
+| **Multiplist Desktop for Mac** | **Free Forever** | Local-first Mac app (`multiplist-local` MCP), zero cloud custody, read-only folder & Obsidian mounting, bounded line-cited Excerpts, Studios & Boards, HTML Capsules |
+| **Cloud Bridge** | **$19/mo** | Hosted HTTPS MCP (`https://multiplist.ai/mcp`) for Claude.ai Web/Mobile, ChatGPT Web, Gemini Web, Perplexity, Grok, and multi-device sync |
+| **Team & Consultancy** | **$49/mo** | Shared client Realms, Studio Decks, custom skills, and autonomous runway workflows |
 
 ### 🟢 Core Tools (12 Free / BYOK)
 - `create_source`: Save a conversation, document, or transcript to the vault with automatic extraction.

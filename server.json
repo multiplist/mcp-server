@@ -422,22 +422,15 @@
       "tagline": "Portable AI Memory Vault & Workspace",
       "homepage": "https://multiplist.ai",
       "docs": "https://multiplist.ai/docs/mcp",
-      "tool_count": 71,
+      "tool_count": 20,
       "tool_categories": [
         "Capture",
-        "Extraction",
         "Discovery",
         "Research",
-        "Annotate",
-        "Custom Skills",
         "Workspace",
         "Studios",
         "Cards",
-        "Collections",
-        "Local Silicon",
         "Assets",
-        "Agent Autonomy",
-        "Production",
         "Realms"
       ],
       "prompt_count": 18
