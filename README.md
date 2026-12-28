@@ -6,6 +6,7 @@
 [![npm version](https://img.shields.io/npm/v/@multiplist/mcp-server.svg)](https://www.npmjs.com/package/@multiplist/mcp-server)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![MCP Spec](https://img.shields.io/badge/MCP-2025--12--11-green.svg)](https://modelcontextprotocol.io)
+[![multiplist/mcp-server MCP server](https://glama.ai/mcp/servers/multiplist/mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/multiplist/mcp-server)
 
 ---
 
