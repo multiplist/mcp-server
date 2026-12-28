@@ -3,7 +3,7 @@
   "name": "ai.multiplist/mcp-server",
   "title": "Multiplist",
   "description": "Portable AI Memory Vault & Workspace: extract decisions, frameworks, and insights with citations.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "websiteUrl": "https://multiplist.ai",
   "repository": {
     "url": "https://github.com/multiplist/mcp-server",
@@ -36,21 +36,17 @@
     }
   ],
   "tiers": {
-    "core": {
-      "price": "$0/mo (BYOK)",
-      "toolCount": 12
+    "desktop": {
+      "price": "$0 (Free Forever Locally)",
+      "toolCount": 27
     },
-    "plus": {
+    "cloudBridge": {
       "price": "$19/mo",
-      "toolCount": 48
+      "toolCount": 20
     },
-    "pro": {
+    "teamAndConsultancy": {
       "price": "$49/mo",
-      "toolCount": 6
-    },
-    "realm": {
-      "price": "$149/mo",
-      "toolCount": 5
+      "toolCount": 20
     }
   },
   "capabilities": {
