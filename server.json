@@ -59,7 +59,7 @@
   "tools": [
     {
       "name": "create_source",
-      "description": "[Vault] Save a conversation, document, or transcript to the vault. Sources always live in the vault — they are never owned by containers. Automatically extracts decisions, frameworks, key passages, and more with full provenance. Use when the user says 'save this conversation,' 'send this to my vault,' 'remember this,' or 'import this document.'",
+      "description": "[Vault] Save a conversation, document, or transcript to the vault. Sources always live in the vault — they are never owned by containers. Immediately indexes deterministic verbatim excerpts with character-level provenance; optional AI seed extraction is off by default and can be run via extract: true or trigger_extraction. Use when the user says 'save this conversation,' 'send this to my vault,' 'remember this,' or 'import this document.'",
       "tier": "core"
     },
     {
