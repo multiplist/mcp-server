@@ -1,0 +1,47 @@
+<svg width="960" height="340" viewBox="0 0 960 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Multiplist MCP Server architecture: Free Local Mac App and Hosted Cloud Bridge returning bounded line-cited Excerpts">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b181d"/>
+      <stop offset="45%" stop-color="#0a0a0b"/>
+      <stop offset="100%" stop-color="#110c12"/>
+    </linearGradient>
+    <linearGradient id="tealCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e242a"/>
+      <stop offset="100%" stop-color="#11161a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="340" rx="18" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="958" height="338" rx="17" stroke="#0097b2" stroke-opacity="0.38" stroke-width="1.5"/>
+
+  <!-- Top Eyebrow & Brand -->
+  <circle cx="36" cy="36" r="12" fill="#0097b2"/>
+  <path fill="#0a0a0b" d="M 41.2 31.4 L 39.8 30.0 L 36.8 33.0 L 36.8 28.8 L 35.2 28.8 L 35.2 33.0 L 32.2 30.0 L 30.8 31.4 L 33.8 34.4 L 29.6 34.4 L 29.6 36.0 L 33.8 36.0 L 30.8 39.0 L 32.2 40.4 L 35.2 37.4 L 35.2 41.6 L 36.8 41.6 L 36.8 37.4 L 39.8 40.4 L 41.2 39.0 L 38.2 36.0 L 42.4 36.0 L 42.4 34.4 L 38.2 34.4 Z"/>
+  <text x="58" y="40" fill="#00b8d9" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">MULTIPLIST · PORTABLE AI MEMORY VAULT &amp; WORKSPACE</text>
+
+  <text x="28" y="76" fill="#f0ede7" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.4">Stop re-explaining yourself across Claude, ChatGPT, Cursor &amp; local AI.</text>
+  <text x="28" y="100" fill="#c6c1b8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5">A usable AI second brain needs verbatim content to be reliable — bounded line-cited Excerpts instead of whole-file dumps.</text>
+
+  <!-- Left Door: Free Local Mac App -->
+  <rect x="28" y="122" width="440" height="146" rx="14" fill="url(#tealCard)" stroke="#0097b2" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="44" y="138" width="162" height="22" rx="6" fill="#0097b2" fill-opacity="0.18" stroke="#0097b2" stroke-opacity="0.5"/>
+  <text x="54" y="153" fill="#00b8d9" font-family="Inter, -apple-system, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">DOOR 1 · FREE FOREVER LOCAL</text>
+  <text x="44" y="182" fill="#f0ede7" font-family="Inter, -apple-system, sans-serif" font-size="16" font-weight="800">Multiplist Desktop for Mac</text>
+  <text x="44" y="203" fill="#c6c1b8" font-family="Inter, -apple-system, sans-serif" font-size="12.5">No terminal or JSON editing. Mount Mac folders read-only,</text>
+  <text x="44" y="220" fill="#c6c1b8" font-family="Inter, -apple-system, sans-serif" font-size="12.5">search line-cited Excerpts in &lt;15ms, connect AI in 1 click.</text>
+  <text x="44" y="248" fill="#00b8d9" font-family="SF Mono, ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">multiplist.ai/download · Claude · Cursor · Codex · LM Studio</text>
+
+  <!-- Right Door: Hosted Cloud Bridge -->
+  <rect x="492" y="122" width="440" height="146" rx="14" fill="#14161a" stroke="#f062b0" stroke-opacity="0.52" stroke-width="1.4"/>
+  <rect x="508" y="138" width="186" height="22" rx="6" fill="#f062b0" fill-opacity="0.14" stroke="#f062b0" stroke-opacity="0.5"/>
+  <text x="518" y="153" fill="#f868b8" font-family="Inter, -apple-system, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">DOOR 2 · WEB &amp; MOBILE AI</text>
+  <text x="508" y="182" fill="#f0ede7" font-family="Inter, -apple-system, sans-serif" font-size="16" font-weight="800">Hosted Cloud Bridge (Streamable HTTP)</text>
+  <text x="508" y="203" fill="#c6c1b8" font-family="Inter, -apple-system, sans-serif" font-size="12.5">Lean 20-tool Excerpt-first default (12 read-only + 8 write)</text>
+  <text x="508" y="220" fill="#c6c1b8" font-family="Inter, -apple-system, sans-serif" font-size="12.5">over OAuth 2.1 + PKCE, Official ChatGPT App &amp; npm stdio proxy.</text>
+  <text x="508" y="248" fill="#f868b8" font-family="SF Mono, ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">https://multiplist.ai/mcp · Claude.ai · ChatGPT · Perplexity</text>
+
+  <!-- Bottom Provenance Strip -->
+  <rect x="28" y="284" width="904" height="36" rx="9" fill="#14161a" stroke="#f0ede7" stroke-opacity="0.1"/>
+  <rect x="28" y="284" width="4" height="36" rx="2" fill="#f062b0"/>
+  <text x="46" y="307" fill="#f0ede7" font-family="Inter, -apple-system, sans-serif" font-size="12.5" font-weight="600">Bounded Excerpts (300B–1.5KB) · Exact Line &amp; Char Provenance · Strict Realm Isolation · Optional ?profile=full</text>
+</svg>
